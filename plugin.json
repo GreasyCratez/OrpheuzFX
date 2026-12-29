@@ -1,0 +1,47 @@
+{
+  "name": "Orpheuz FX",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "OrFx",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/orpheuz-fx-arm32.so",
+  "file64": "VST/orpheuz-fx-arm64.so",
+  "author": "GreasyCratez",
+  "shortName": "ORPHEUZ FX",
+  "knobs": [
+    {
+      "parameter": 66,
+      "label": "Follow"
+    },
+    {
+      "parameter": 39,
+      "label": "Feedback"
+    },
+    {
+      "parameter": 72,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 68,
+      "label": "Bend"
+    },
+    {
+      "parameter": 40,
+      "label": "Delay"
+    },
+    {
+      "parameter": 46,
+      "label": "Dist"
+    }
+  ],
+  "url": "https://greasy.wtf/cratez",
+  "description": "The Orpheuz drone machine with an audio input. What you play into it opens its eight voices, by loudness or because it hears each voice's own pitch, bends them with audio-rate FM, and runs through the same two cross-coupled lo-fi delays and distortion. Touch the eight steel plates to play over the track. A governor keeps it as loud as the input. 24 programs.",
+  "license": "MIT"
+}
